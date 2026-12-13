@@ -1,0 +1,10 @@
+﻿*.o
+*.tab.c
+*.tab.h
+lex.yy.c
+mini_compiler
+*.exe
+*.out
+.vscode/
+.DS_Store
+Thumbs.db
